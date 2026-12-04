@@ -1,0 +1,20 @@
+{
+  "name": "cupy_cuda12x",
+  "package": "cupy-cuda12x",
+  "version": "1.0.0",
+  "title": "مكتبة cupy_cuda12x — مكتبة cupy للغة APL للغة APL",
+  "description": "مكتبة cupy للغة APL. كلمات عربية للغة APL تلف حزمة cupy.",
+  "entry": "cupy_cuda12x_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cupy-cuda12x"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cupy_cuda12x"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cupy_cuda12x"
+}
